@@ -12,8 +12,8 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@quickengine/quick':
-        specifier: link:/Users/ash/Desktop/Projects/QuickEngine/quickengine/packages/sdk
-        version: link:../../QuickEngine/quickengine/packages/sdk
+        specifier: ^0.1.0
+        version: 0.1.0
       next:
         specifier: 16.3.0
         version: 16.3.0(@types/node@20.19.43)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -366,6 +366,9 @@ packages:
     peerDependencies:
       react: '>= 16.8'
       react-dom: '>= 16.8'
+
+  '@quickengine/quick@0.1.0':
+    resolution: {integrity: sha512-KnTMfyKQ+AvvENCeVeQrpTTA2v+08ondqpwjxN+9vLwWfN7dK3RK41PBh0rbmpGAJ5pu0fstfbPFFiyS6TSPxQ==}
 
   '@swc/helpers@0.5.15':
     resolution: {integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==}
@@ -889,6 +892,8 @@ snapshots:
     dependencies:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
+
+  '@quickengine/quick@0.1.0': {}
 
   '@swc/helpers@0.5.15':
     dependencies:

@@ -30,16 +30,6 @@ const contentSecurityPolicy = [
 const nextConfig: NextConfig = {
   reactCompiler: true,
 
-  // ⚠️ TEMPORARY, and it comes out the moment @quickengine/quick is on npm.
-  //
-  // The SDK is currently a pnpm `link:` to a sibling checkout, and Turbopack
-  // will not follow a symlink that escapes the project root. Widening the root
-  // makes the link resolvable for local development only. A published package
-  // needs none of this — which is exactly why the link cannot ship.
-  turbopack: {
-    root: "/Users/ash/Desktop/Projects",
-  },
-
   async headers() {
     return [
       {

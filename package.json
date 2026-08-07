@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
-    "@quickengine/quick": "link:/Users/ash/Desktop/Projects/QuickEngine/quickengine/packages/sdk",
+    "@quickengine/quick": "^0.1.0",
     "next": "16.3.0",
     "react": "19.2.8",
     "react-dom": "19.2.8"
